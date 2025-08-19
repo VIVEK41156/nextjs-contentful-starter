@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth color transitions for theme toggle */
+:root {
+  --transition-fast: 150ms;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased transition-colors duration-200;
+}
+
+.glass {
+  @apply bg-white/60 dark:bg-slate-900/50 backdrop-blur supports-[backdrop-filter]:bg-white/40; 
+}
+
+.container-px {
+  @apply px-4 sm:px-6 lg:px-8;
+}
+

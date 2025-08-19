@@ -1,3 +1,44 @@
+## Modern Business Website Boilerplate
+
+This project is a full-stack boilerplate for a modern business website.
+
+- Frontend: React + Vite, Tailwind CSS, React Router, Framer Motion
+- Backend: Node.js + Express, MongoDB (Mongoose)
+- Pages: Home, About Us, Blogs, Discovery (+ Blog detail)
+- Features: Dark/Light mode, animated UI, responsive layout, sticky navbar, mobile menu, newsletter form, testimonials, SEO meta, favicon
+
+### Quick Start
+
+1) Server
+
+```bash
+cd server
+cp .env.example .env   # edit MONGODB_URI if you have Mongo running
+npm install
+npm run dev
+```
+
+2) Client
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Open the URL printed by the client (typically `http://localhost:5173`). API is proxied to `http://localhost:5000` under `/api`.
+
+### Environment
+
+- `server/.env`:
+  - `PORT=5000`
+  - `MONGODB_URI=mongodb://localhost:27017/business_site`
+
+### Notes
+
+- If MongoDB is not available, the Blogs API falls back to returning dummy data from `server/data/seed.js`.
+- Newsletter submissions are accepted and stored in Mongo (if connected) or an in-memory array.
+
 # Netlify Next.js + Contentful Minimal Starter
 
 ![Screenshot](https://assets.stackbit.com/docs/tutorial-shared-thumb.png)
